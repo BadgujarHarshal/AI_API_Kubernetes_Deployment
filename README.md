@@ -155,7 +155,6 @@ This project helped me better understand how AI applications can be prepared for
 - Deploy using managed Kubernetes services
 
 ---
-
 # Author
 
 Harshal Badgujar
